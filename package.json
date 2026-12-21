@@ -45,7 +45,7 @@
     "@types/jest": "^30.0.0",
     "@types/node": "^26.6.11",
     "@types/vscode": "^1.150.0",
-    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
     "@typescript-eslint/parser": "^8.76.0",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
